@@ -1,16 +1,96 @@
-# React + Vite
+# 🛒 React Shopping Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 
-Currently, two official plugins are available:
+A React-based shopping cart application that provides a
+simple and interactive online shopping experience.
+Users can browse products, manage their cart, adjust
+product quantities, and complete a simulated checkout.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- Product listing
+- Add and remove products from the cart
+- Increase and decrease product quantities
+- Dynamic shopping cart management
+- Automatic total price calculation
+- Checkout page
+- Order confirmation
+- Client-side navigation
+- Global state management using Context API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- React Router
+- Context API
+- HTML5
+- CSS3
+- Vite
+- Git & GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Ahmad4175/react-shopping-cart.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd react-shopping-cart
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🎯 Learning Objectives
+
+This project demonstrates practical knowledge of:
+
+- React components
+- React Hooks
+- State management
+- Context API
+- React Router
+- Event handling
+- Dynamic rendering
+- Component-based architecture
+
+## 🔮 Future Improvements
+
+- Product search and filtering
+- User authentication
+- Wishlist functionality
+- Persistent shopping cart
+- Backend and database integration
+- Payment gateway integration
+
+## 👨‍💻 Author
+
+**Ahmad Rumman**
+
+GitHub: [Ahmad4175](https://github.com/Ahmad4175)
+
+## ⭐ Support
+
+If you find this project useful, consider giving
+the repository a star.
